@@ -25,16 +25,26 @@ Use Collections to group related 3D models for projects, themes, or sets. Collec
 - Hidden models are always visible inside the collection view so you can work with your full set
 
 ### Add a model to an existing collection
-- Open a model’s details (click a card → opens the model details drawer)
-- Scroll below the Model Preview and use:
-  - “Add to Collection” → pick the target collection
-- The model is added and immediately marked hidden outside collections
+- **From the model details drawer**
+  - Open a model’s details (click a card → opens the model details drawer)
+  - Scroll below the Model Preview and use “Add to Collection” → pick the target collection
+  - The model is added and immediately marked hidden outside collections
+- **From the collections drawer (great for bulk adds)**
+  1. Enter selection mode in the grid (click a card or use the “Select” button) and choose the “Collection” action in the toolbar.
+  2. In the drawer, switch to the **Existing** tab.
+  3. Pick the destination collection and save. Every selected model is appended at once and marked hidden outside collections.
+  4. Close selection mode when you’re done—the drawer remembers which collection you last used during the session.
 
 ### Remove a model from a collection
 - Open the model’s details drawer
 - Below the Model Preview, use:
   - “Remove from Collection” → choose which collection to remove it from
 - If the model doesn’t belong to any collection after removal, it will be unhidden automatically
+- **Remove multiple items with select mode**
+  1. Open the collection you want to tidy and click **Select** to enter selection mode.
+  2. Choose the models to drop, then hit the **Collection** button in the selection toolbar.
+  3. The drawer opens with a **Remove from collection** panel. Confirm to pull the selected items out without deleting their files.
+  4. When you exit selection mode, the view refreshes—any models no longer in a collection become visible in the main library again.
 
 ### Delete a collection
 - Open the collection you want to delete (or use the collection management UI)
